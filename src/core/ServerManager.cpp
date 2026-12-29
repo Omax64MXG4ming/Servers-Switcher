@@ -180,7 +180,7 @@ const std::string& databaseURL) {
 }
 
 geode::Result<> ServerManager::setActiveServer(
-const std::string& i) {
+const std::string& id) {
   if (!findServer(id)) {
     return Err("Server profile not found");
   }
