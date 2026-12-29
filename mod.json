@@ -1,5 +1,5 @@
 {
-    "geode": "6.1.0",
+    "geode": "6.2.0",
     "gd": {
         "win": "2.2091",
         "android": "2.2091"
@@ -14,5 +14,10 @@
 		"online",
         "gdps"
 	],
-    "early-load": true
+    "early-load": true,
+	"dependencies": {
+		"geode.node-ids": {
+			"version": ">=v1.23.3",
+			"required": false
+		}
 }
